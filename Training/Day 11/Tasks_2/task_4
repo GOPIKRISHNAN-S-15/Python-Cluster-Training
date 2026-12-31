@@ -1,0 +1,13 @@
+PS D:\Python Training\Day 11\Tasks_2> python
+Python 3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+Ctrl click to launch VS Code Native REPL (https://aka.ms/python-native-repl)
+>>> 100+20
+120
+>>> len("Python")
+6
+>>> "python".upper()
+'PYTHON'
+>>> 25*4
+100
+>>> 
